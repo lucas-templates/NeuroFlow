@@ -1,0 +1,245 @@
+:root {
+    --deep-indigo: #283593;
+    --light-blue: #E3F2FD;
+    --neural-yellow: #FFD600;
+    --focus-green: #4CAF50;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--deep-indigo);
+    color: var(--light-blue);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: rgba(227, 242, 253, 0.1);
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(227, 242, 253, 0.2);
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+/* Header */
+.header {
+    background-color: var(--deep-indigo);
+    border-bottom: 1px solid rgba(227, 242, 253, 0.1);
+}
+
+.header h1 {
+    color: var(--light-blue);
+    font-weight: 300;
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+.brain-logo {
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.9;
+    }
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, var(--deep-indigo) 0%, #1a237e 100%);
+    padding: 4rem 0;
+    min-height: calc(100vh - 200px);
+}
+
+.min-vh-75 {
+    min-height: 70vh;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--light-blue);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: rgba(227, 242, 253, 0.8);
+    margin-bottom: 2rem;
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+.hero-buttons .btn {
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 2px solid;
+}
+
+.btn-primary {
+    background-color: var(--neural-yellow);
+    border-color: var(--neural-yellow);
+    color: var(--deep-indigo);
+}
+
+.btn-primary:hover {
+    background-color: #ffc400;
+    border-color: #ffc400;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 214, 0, 0.3);
+}
+
+.btn-outline-primary {
+    border-color: var(--light-blue);
+    color: var(--light-blue);
+    background-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--light-blue);
+    color: var(--deep-indigo);
+    transform: translateY(-2px);
+}
+
+/* Brain Visualization */
+.brain-visualization {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+#brainwaveCanvas {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    background: rgba(227, 242, 253, 0.05);
+    padding: 1rem;
+}
+
+/* Progress Section */
+.progress-section {
+    background-color: rgba(26, 35, 126, 0.5);
+    padding: 4rem 0;
+}
+
+.progress-section h3 {
+    color: var(--light-blue);
+    font-weight: 300;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+.progress-card {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(227, 242, 253, 0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(227, 242, 253, 0.1);
+    transition: all 0.3s ease;
+}
+
+.progress-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-color: rgba(76, 175, 80, 0.3);
+}
+
+.progress-card h4 {
+    color: var(--light-blue);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.progress-circle {
+    position: relative;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.progress-ring {
+    transform: rotate(-90deg);
+}
+
+.progress-ring-circle {
+    transition: stroke-dashoffset 1s ease-in-out;
+}
+
+.progress-ring-progress {
+    stroke-dasharray: 339.292;
+    stroke-dashoffset: 339.292;
+    transition: stroke-dashoffset 1.5s ease-in-out;
+}
+
+.progress-value {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--focus-green);
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    background-color: rgba(227, 242, 253, 0.1);
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(227, 242, 253, 0.2);
+    font-size: 0.9rem;
+    color: rgba(227, 242, 253, 0.7);
+}
+
+.copyright-link {
+    color: var(--neural-yellow);
+    text-decoration: underline;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 10px rgba(255, 214, 0, 0.5);
+}
+
+.copyright-link:hover {
+    color: #ffc400;
+    text-shadow: 0 0 15px rgba(255, 214, 0, 0.8);
+    transform: scale(1.05);
+    display: inline-block;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .brain-logo svg {
+        width: 45px;
+        height: 45px;
+    }
+}
+
